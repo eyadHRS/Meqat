@@ -1,5 +1,4 @@
 # Meqat
-# Meqat
 
 **A Windows application that tracks how much time you spend using your applications and games.**
 
