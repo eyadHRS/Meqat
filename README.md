@@ -22,6 +22,8 @@ Built for accuracy, simplicity, and reliability.
 
 ---
 
+<img width="1160" height="773" alt="Screenshot 2026-11-29 010853" src="https://github.com/user-attachments/assets/feb68204-cdca-4e12-b8b0-0a7352ec90a5" />
+
 ## Features
 
 ### Automatic Application Tracking
