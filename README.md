@@ -1,3 +1,17 @@
+![Meqat Banner](assets/meqat-banner.png)
+
+<div align="center">
+
+# Meqat
+
+**A Windows application that tracks your application and game usage time.**
+
+[Download](../../releases) · [Report a Bug](../../issues)
+
+</div>
+
+---
+
 # Meqat
 
 **A Windows application that tracks how much time you spend using your applications and games.**
