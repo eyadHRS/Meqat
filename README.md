@@ -67,7 +67,9 @@ Built for accuracy, simplicity, and reliability.
 
 ## Screenshots
 
-<img width="1160" height="773" alt="Screenshot 2026-11-29 010853" src="https://github.com/user-attachments/assets/feb68204-cdca-4e12-b8b0-0a7352ec90a5" />
+<img width="1175" height="783" alt="Screenshot 2026-11-29 130716" src="https://github.com/user-attachments/assets/dbb592ff-7268-4bd8-9258-09d8ea14b551" />
+
+<img width="1177" height="781" alt="Screenshot 2026-11-29 130735" src="https://github.com/user-attachments/assets/1ff42831-0dfc-43e0-8011-4b278a72f651" />
 
 ---
 
